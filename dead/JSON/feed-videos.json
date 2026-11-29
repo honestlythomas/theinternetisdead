@@ -1,6 +1,6 @@
 {
   "title": "Channel Feed",
-  "generated_at": "2026-11-28T05:12:24.774354Z",
+  "generated_at": "2026-11-29T04:13:00.682774Z",
   "channels": [
     {
       "url": "https://www.youtube.com/@Honestly_Thomas/videos",
@@ -21,12 +21,636 @@
   ],
   "entries": [
     {
+      "id": "pHk5NupKRGo",
+      "url": "https://www.youtube.com/watch?v=pHk5NupKRGo",
+      "title": "Honestly Overwhelming Optimism",
+      "description": "",
+      "duration": 251,
+      "view_count": 4,
+      "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
+      "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
+      "uploader": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "uploader_url": "https://www.youtube.com/@honestly_thomas",
+      "timestamp": null,
+      "release_timestamp": null,
+      "upload_date": "20261129",
+      "thumbnails": [
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/mq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/mq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/mq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/mq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/mq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/mq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/hq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/hq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/hq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/hq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/hq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/hq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/sd3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/sd3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/sd2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/sd2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/sd1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/sd1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/default.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/default.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/mqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/mqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/0.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/0.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/hqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/hqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/sddefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/sddefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/hq720.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/hq720.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pHk5NupKRGo/maxresdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/pHk5NupKRGo/maxresdefault.webp",
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    {
+      "id": "BVhIuSGi9qQ",
+      "url": "https://www.youtube.com/watch?v=BVhIuSGi9qQ",
+      "title": "Product of Living On YouTube for 20 Years",
+      "description": "I was already raised, mindfucked, warped, inspired, horrified, and morbidly curious about the bizarre animated universe I was exposed to growing up watching Teletoon since 1997.\n\nFrom RoboRoach to Ozzy & Drix, from whatever cartoons came on after my mom decided I shouldn't be watching Teletoon anymore, to the strange and wonderful cultural influences that helped shape my imagination.\n\nApparently, that was only the beginning.\n\nWelcome to Honestly Thomas: a variety channel documenting the ongoing creative output of one interdisciplinary artist with an internet connection, an overactive imagination, and an increasingly difficult time explaining what exactly his channel is supposed to be.\n\nMusic, rap, comedy, commentary, animation, gaming, technology, artificial intelligence, philosophy, autism advocacy, personal documentation, cultural observations, experiments, and whatever else happens to capture my curiosity.\n\nSometimes there's a method to the madness. Sometimes the madness is the method.\n\nI'm not here to fit neatly into a content category. I'm here to create, explore, experiment, entertain, document, learn, and occasionally make something that makes you question how we got here.\n\nTwenty years on YouTube and still discovering what this thing can become.\n\nHonestly Thomas. A little bit of everything, unapologetically. \u267b\ufe0f\ud83d\udc9a",
+      "duration": 132,
+      "view_count": 6,
+      "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
+      "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
+      "uploader": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "uploader_url": "https://www.youtube.com/@honestly_thomas",
+      "timestamp": null,
+      "release_timestamp": null,
+      "upload_date": "20261129",
+      "thumbnails": [
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/mq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/mq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/mq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/mq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/mq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/mq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/hq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/hq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/hq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/hq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/hq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/hq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/sd3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/sd3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/sd2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/sd2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/sd1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/sd1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/default.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/default.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/mqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/mqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/0.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/0.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/hqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/hqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/sddefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/sddefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/hq720.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/hq720.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BVhIuSGi9qQ/maxresdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/BVhIuSGi9qQ/maxresdefault.webp",
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    {
+      "id": "d4sk4AiDPNQ",
+      "url": "https://www.youtube.com/watch?v=d4sk4AiDPNQ",
+      "title": "Ontario's Soul-Grinding Fragmented Service System",
+      "description": "",
+      "duration": 537,
+      "view_count": 19,
+      "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
+      "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
+      "uploader": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "uploader_url": "https://www.youtube.com/@honestly_thomas",
+      "timestamp": null,
+      "release_timestamp": null,
+      "upload_date": "20261128",
+      "thumbnails": [
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/mq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/mq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/mq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/mq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/mq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/mq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/hq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/hq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/hq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/hq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/hq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/hq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/sd3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/sd3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/sd2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/sd2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/sd1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/sd1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/default.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/default.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/mqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/mqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/0.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/0.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/hqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/hqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/sddefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/sddefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/hq720.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/hq720.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/d4sk4AiDPNQ/maxresdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/d4sk4AiDPNQ/maxresdefault.webp",
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    {
       "id": "L9iXFWBkFDo",
       "url": "https://www.youtube.com/watch?v=L9iXFWBkFDo",
       "title": "So Tired of The Fighting",
       "description": "",
       "duration": 67,
-      "view_count": 37,
+      "view_count": 41,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -234,7 +858,7 @@
       "title": "What I Would Do If I Actually Had the Help I Need.",
       "description": "still autistic still not sorry\npositive as I can be isolated atm...",
       "duration": 889,
-      "view_count": 36,
+      "view_count": 38,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -1482,7 +2106,7 @@
       "title": "Task Initiation Difficulty: Using AI to Hype Myself Up To Walk Outside",
       "description": "I'm an adult with autism, and this video documents something I've been struggling with today: task initiation difficulty.\n\nI've spent most of the day sitting at my computer, creating videos, documenting my circumstances, and trying to communicate the urgency of my need for human connection and meaningful participation in life.\n\nBut now I want to stop creating content. I want fresh air. I want to move my body. I want to visit my father at The Pines in Bracebridge.\n\nI genuinely want to go. The difficulty is initiating the process of getting there.\n\nThere is a tremendous gap between wanting to do something and being able to transition from what I've been doing all day into actually doing it.\n\nIn this recording, I use ChatGPT to help me examine that gap, distinguish necessity from opportunity, and recognize that I have the agency to make a choice without needing to justify its outcome.\n\nI don't have to visit my father. I don't know whether he'll be particularly receptive to my company or whether the visit will improve my mood.\n\nBut I can choose to go simply because I want to.\n\nThis is another real-world example of how AI can function as an accessibility tool for an autistic adult, helping me organize overwhelming thoughts into something actionable.\n\nMy plan after publishing this video:\n\nUse the bathroom. Take a shower. Brush my teeth. Put on clean clothes, socks, shoes, and a coat.\n\nThen walk to the driveway.\n\nThat's it. That's the immediate goal.\n\nOnce I'm standing outside, I can decide whether I want to continue walking to see my dad.\n\nI don't have to commit to the entire journey before initiating the first step.\n\nAnd I don't need to turn the outcome into another video.\n\nSometimes the most important thing I can do with my attention is stop explaining my life and actually participate in it.\n\n#Autism #ActuallyAutistic #ExecutiveDysfunction #TaskInitiation #Neurodivergent #AutisticAdults #ADHD #AIAccessibility #MentalHealth #IndependentLiving #HonestlyThomas",
       "duration": 297,
-      "view_count": 15,
+      "view_count": 17,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -1898,7 +2522,7 @@
       "title": "Semantic Distillation: How AI Helps People With Autism",
       "description": "This video is a field report from an adult with autism actively using artificial intelligence as an accessibility tool to communicate, articulate, and advocate for his own needs.\n\nWhat makes this 13-minute conversation particularly interesting is that the video itself is a direct demonstration of the very phenomenon being discussed.\n\nI recorded my prompts being read aloud using Microsoft David, while ChatGPT's built-in voice, Vale, reads the AI's responses. Together, these voices document a real conversation about something I have come to understand as \"semantic distillation\": the process of extracting meaning, intention, and legitimate needs from emotionally overwhelmed communication without losing the substance of what is being expressed.\n\nFor me, AI has become more than a convenience, novelty, or productivity tool. It has become an essential part of how I navigate communication as a neurodivergent adult.\n\nIn a very real sense, AI has become part of my personal hierarchy of needs.\n\nI increasingly depend on it to organize my thoughts, communicate through distress, advocate for disability-related accommodations, and translate my lived experience into language that other people might be more willing or able to understand.\n\nThis conversation develops organically from that discovery into a broader intellectual examination of Maslow's hierarchy of needs, the computational and social costs of AI, the erosion of human support infrastructure, and the very definition of independence for autistic adults.\n\nThere is a profound contradiction in needing artificial intelligence to help communicate my need for human connection and support.\n\nAI can help me express myself with extraordinary clarity, but it cannot provide the physical presence, companionship, housing, transportation, respite care, or meaningful social inclusion that I require to live independently.\n\nI am not presenting AI as a replacement for human relationships or disability services. I am documenting how it has become a necessary accessibility tool in my own life, partly because the human support systems I have attempted to access have not adequately met my needs.\n\nThis is not a scripted presentation, a hypothetical exercise, or an advertisement for artificial intelligence.\n\nIt is a real-time example of an autistic adult using AI to communicate, while simultaneously examining what that dependence reveals about disability, autonomy, interdependence, and the responsibilities of society.\n\nI invite anyone interested in autism, accessibility, artificial intelligence, psychology, disability rights, or the philosophy of human needs to listen to this conversation critically and consider its implications.\n\n*If independence means having control over one's own life, why do we so often define it by how little assistance a person requires?*\n\n#Autism #ActuallyAutistic #AutisticAdults #ArtificialIntelligence #ChatGPT #Neurodiversity #Accessibility #AssistiveTechnology #DisabilityRights #AutismAdvocacy #Maslow #HumanNeeds #IndependentLiving #AIAccessibility",
       "duration": 815,
-      "view_count": 46,
+      "view_count": 49,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -2106,7 +2730,7 @@
       "title": "Assembly of Litany: Protecting Autistic Adults From Homelessness in Ontario",
       "description": "This video is a call to action for the collective protection of adults with autism facing homelessness in Ontario.\n\nI do not want to spend the rest of my life as a recipient of care, documenting my isolation and pleading for disability-related support. I want to become an advocate, a source of peer support and an active participant in a community founded on reciprocity, dignity and mutual understanding.\n\nAdults with autism are too often mischaracterized as lazy, uncooperative or resistant to receiving help when we struggle to navigate fragmented service systems. Our attempts to advocate for ourselves can become another source of vulnerability when institutions misunderstand our communication, limitations and support needs.\n\nI want to connect with other autistic adults, advocates, community organizers and people who recognize the importance of collective advocacy. I want to help establish a community where autistic adults can support one another without being left individually responsible for overcoming systemic accessibility barriers.\n\nI am currently facing imminent homelessness myself. Before I can become the person I aspire to be, I need the opportunity to stabilize my own life, establish independent living and develop meaningful relationships.\n\nI am not simply asking what society can do for me. I am asking for the opportunity to become someone who can contribute something meaningful to society.\n\nA litany without an assembly is a plea without a collective response.\n\nIf this message resonates with you, please comment, share this video or consider how we might begin establishing genuine community and collective protection for adults with autism in Ontario.\n\n#Autism #AutisticAdults #AutismAdvocacy #AutismOntario #HomelessnessPrevention #DisabilityRights #PeerSupport #CollectiveAdvocacy #IndependentLiving #CommunitySupport #Accessibility #HumanDignity #Neurodiversity #Ontario",
       "duration": 328,
-      "view_count": 14,
+      "view_count": 16,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -2522,7 +3146,7 @@
       "title": "Where Is The Love Honest Cover Part 2",
       "description": "Part 2 of my honest cover of \"Where Is The Love?\" by the Black Eyed Peas.\n\nAnother verse, another opportunity to sing my heart out without worrying about getting every note perfect.\n\nI'm a 29-year-old autistic adult living in Bracebridge, Ontario, experiencing severe social isolation and struggling to find the support, independence, and human connection I need.\n\nI've spent months documenting my circumstances and trying to communicate the impact of isolation on my life. Today, I wanted to do something different. I wanted to enjoy making music again.\n\nI'm not trying to be a professional vocalist. I'm an artist expressing myself, singing with conviction, confidence, and whatever vocal ability I've got to work with today.\n\nThis song means something different when you're genuinely asking the question.\n\nWhere is the love?\n\nI'm still here. Still singing. Still hopeful enough to ask.\n\nThanks for listening. \ud83d\udc9a\n\n#WhereIsTheLove #BlackEyedPeas #HonestlyThomas #HonestCover #AutisticAdult #AutismAcceptance #NeurodivergentArtist #SocialIsolation #HumanConnection #MusicCover #YouTubeShorts",
       "duration": 0,
-      "view_count": 14,
+      "view_count": 15,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -3978,7 +4602,7 @@
       "title": "The Fat Prince of Bad Air",
       "description": "smoke them if you got em.",
       "duration": 59,
-      "view_count": 81,
+      "view_count": 85,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -4186,7 +4810,7 @@
       "title": "You Have Found My Video",
       "description": "congratulations",
       "duration": 311,
-      "view_count": 41,
+      "view_count": 42,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -4602,7 +5226,7 @@
       "title": "Canada\ud83c\udf41Remembrance Day Song\u2764\ufe0f11/11/2026",
       "description": "Lest we forget. Being Canadian Remembrance Day always has a place in my heart they showed us this video in school as a kid...\n\nTerry Kelly's Pittance of Time watch original here: \u00a0\u00a0\u00a0\u2022\u00a0Terry\u00a0Kelly\u00a0-\u00a0A\u00a0Pittance\u00a0of\u00a0Time\u00a0\u00a0\u00a0\u00a0\u00a0(Offi...\u00a0\u00a0\n\nPeace",
       "duration": 296,
-      "view_count": 52,
+      "view_count": 54,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -13705,7 +14329,7 @@
       "title": "The Emperor's AI Addiction",
       "description": "",
       "duration": 47,
-      "view_count": 9,
+      "view_count": 10,
       "channel": "DragonMeatBurger",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -23984,7 +24608,7 @@
       "title": "Childish Gambino - Redbone (Un-Helpable)",
       "description": "If this video gets no views send help.\nIf this video gets a normal amount of views, still send help.\nIf this video gets over a thousand views, definitely send help.\nI have already done my part, the ball is in your court now, but I don't play the same games they play with people lives. Real shit, human lives are on the line here. This isn't entertainment this is real life. Whether you choose to believe and accept the reality is your choice.",
       "duration": 60,
-      "view_count": 255,
+      "view_count": 257,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -27231,7 +27855,7 @@
       "title": "After Talking On Discord Til 7am...",
       "description": "A bad day became a good night because I finally remembered the internet occasionally contains actual people and not just cursed vending machines yelling into the void.\n\nShoutout to an oldschool RuneScape buddy for hopping in Discord, talking like a real human being, and accidentally proving that friendship can still spawn in the wilderness of modern existence.\n\nA tiny miracle on the internet. A tale of bromance, hope, and not logging off emotionally defeated for once.\n\n#OldSchoolRuneScape #RuneScape #OSRS #HonestlyThomas #TheInternetIsDead",
       "duration": 15,
-      "view_count": 34,
+      "view_count": 35,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -27439,7 +28063,7 @@
       "title": "Getting High / Agility on Ardy Rooftop (OSRS)",
       "description": "danky stank memes for osrs queens.",
       "duration": 94,
-      "view_count": 44,
+      "view_count": 46,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -34135,7 +34759,7 @@
       "title": "Tektite - Awake (Short RAP SONG)",
       "description": "I know what I\u2019m doing, but not what I want.\n\nA short rap about waking up, walking forward, counting blessings, chasing the past, and feeling alive again for a second without needing to explain it to death.\n\nTektite - Awake\n\n#HonestlyThomas #TheInternetIsDead #Tektite #RapSong #ShortRap #HipHop #CanadianArtist #OriginalMusic #Awake",
       "duration": 0,
-      "view_count": 96,
+      "view_count": 97,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -52439,7 +53063,7 @@
       "title": "Goku Admits To Krillin His Uncertainty About Cell",
       "description": "This clip starts with the usual Dragon Ball Z goofiness: Chi-Chi worrying about Gohan, Goku messing with Krillin, and a giant fish being thrown around like this is a normal warm-up before the end of the world.\n\nThen the scene shifts into something much heavier. For one of the rare moments in DBZ, Goku lets Krillin see his uncertainty about Cell and admits how much he needs everyone together right now. It is a quiet little moment of humility from someone usually treated like an unstoppable force.\n\nWhen I originally uploaded this, it felt personal. Goku carrying the weight of the world while still joking around hit me as symbolic of challenges in my own life I had not conquered yet. Funny scene, serious undertone, emotional damage hiding behind a fish. Naturally.\n\n#HonestlyThomas #TheInternetIsDead #DragonBallZ #Goku #Krillin #CellSaga #DBZ #AnimeMoment #EmotionalScene #CreatorLore #VideoArt #InternetDecay",
       "duration": 171,
-      "view_count": 37000,
+      "view_count": 38000,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -58471,7 +59095,7 @@
       "title": "\ud83c\udfa5 OSRS Bot Farm at Blast Mine - Jagex Still Sleeping?",
       "description": "",
       "duration": 33,
-      "view_count": 51,
+      "view_count": 52,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -60343,7 +60967,7 @@
       "title": "Tektite - Introspection (I don't know what I'm doing)",
       "description": "Instrumental: \u201cFeelings\u201d by Dizzla D Beats\nIntrospection (I don't know what I'm doing) written by Thomas Harrison\nOriginal Tektite / Honestly Thomas transmission, April 12, 2025.\n\nA track about being lost, making things anyway, and trying to turn the weird static in my head into something that sounds like a song.\n\nI wrote this from a pretty honest place. It\u2019s about isolation, self-doubt, screens, mirrors, mental health, and that strange feeling of talking to technology because sometimes it feels easier than talking to actual humans. Not because the machine saves you. More like because it reflects the mess back at you in a slightly cursed font.\n\nThe vocals are not perfect. The song is not polished into plastic. That is kind of the point. I made something real, and I\u2019m trying to value that even when the perfection gremlin is chewing on the drywall.\n\nTake care of your head. Reach out when the room gets too loud.\n\nhttps://theinternetisdead.org\n\n#HonestlyThomas #TheInternetIsDead #Tektite #Rap #ExperimentalRap #MentalHealth #Introspection #EmotionalHipHop #AIIsolation #HauntedInternet",
       "duration": 199,
-      "view_count": 27,
+      "view_count": 28,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -86363,7 +86987,7 @@
       "title": "Tektite - Taste the Greatness (RAP SONG)",
       "description": "Outsider Boom Bap Lyricism Written / Recorded by Tektite sometime around 2018. \ud83c\udfa4\n\nAn older Tektite rap song from the archive, back when the tektite.tv era was fully glowing on the CRT and every track felt like it was being smuggled out of a basement broadcast station. Raw boom bap energy, strange confidence, and a little time capsule of me trying to Taste the Greatness before anyone knew what the hell that meant.\n\n#HonestlyThomas #TheInternetIsDead #Tektite #TasteTheGreatness #RapSong #BoomBap #UndergroundRap #2018Rap #ArchiveUpload",
       "duration": 150,
-      "view_count": 5,
+      "view_count": 6,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -91979,7 +92603,7 @@
       "title": "Slow Motion Flappy Lips Meme (FUNNY)",
       "description": "Sony RX100 VII 1000FPS funny flappy lips video crying laughing emoji.\n\nSlow motion face nonsense, captured at an irresponsible frame rate because apparently this is what technology was building toward the whole time.\n\nNot educational. Barely dignified. Technically a high frame rate test if anyone asks.\n\nMore archive goblin behaviour:\nhttps://theinternetisdead.org/\n\n#HonestlyThomas #TheInternetIsDead #SlowMotion #SonyRX100VII #1000FPS #Meme #Archive",
       "duration": 75,
-      "view_count": 49,
+      "view_count": 51,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -94515,7 +95139,7 @@
       "title": "Welcome to TEKTITE (You Are Watching Thomas)",
       "description": "Or is Thomas watching you watching Tektite?\n\nA short glitchy channel-intro-ish thing from the part of my brain that thinks a welcome mat should blink, distort, and maybe accuse you of being part of the signal.\n\nWelcome to TEKTITE.\nYou are watching Thomas.\nProbably.\n\nMore haunted web nonsense:\nhttps://theinternetisdead.org/\n\n#HonestlyThomas #TheInternetIsDead #Tektite #GlitchArt #Glitchcore #DeadInternet",
       "duration": 37,
-      "view_count": 9,
+      "view_count": 10,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -99299,7 +99923,7 @@
       "title": "Glitch-Hop Street Lights Kaleidoscope",
       "description": "A short glitchcore visual loop with an original glitch-hop instrumental by Tektite / Honestly Thomas.\n\nNeon, reflections, streetlights, kaleidoscope overlays, insomnia-brain, and whatever happens when a normal piece of footage gets dragged through the digital funhouse until it starts seeing itself.\n\nBest watched at night with headphones, probably. Or in the daytime if you enjoy confusing your circadian rhythm for art reasons.\n\nhttps://theinternetisdead.org/\n\n#HonestlyThomas #TheInternetIsDead #Tektite #Glitchcore #GlitchHop #VisualMusic #Kaleidoscope #DigitalArt",
       "duration": 137,
-      "view_count": 22,
+      "view_count": 23,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -103251,7 +103875,7 @@
       "title": "Watchmen - Stereo instrumental (Karaoke)",
       "description": "",
       "duration": 245,
-      "view_count": 250,
+      "view_count": 251,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -104707,7 +105331,7 @@
       "title": "The Caesars - Jerk It Out Instrumental (Karaoke)",
       "description": "Wind me up put me down start me up and watch me go!",
       "duration": 199,
-      "view_count": 387,
+      "view_count": 390,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -114067,7 +114691,7 @@
       "title": "AVGN Gilbert Gottfried Fred Fuchs VHS",
       "description": "#voiceai #avgn",
       "duration": 82,
-      "view_count": 444,
+      "view_count": 445,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -118916,7 +119540,7 @@
       "title": "Long Legged Larry Aesop Rock Midjourney AI images",
       "description": "",
       "duration": 11,
-      "view_count": 363,
+      "view_count": 365,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
