@@ -1,6 +1,6 @@
 {
   "title": "Channel Feed",
-  "generated_at": "2026-12-02T18:48:39.429635Z",
+  "generated_at": "2026-12-03T22:31:54.763668Z",
   "channels": [
     {
       "url": "https://www.youtube.com/@Honestly_Thomas/videos",
@@ -21,12 +21,220 @@
   ],
   "entries": [
     {
+      "id": "xC_Iq_v0htQ",
+      "url": "https://www.youtube.com/watch?v=xC_Iq_v0htQ",
+      "title": "Sunset Grill Changed My Life Forever...",
+      "description": "Original description I wrote: \"Eat some you know you like your slop piggy.\"\n\nChatGPT's less unhinged description it wrote:\n\"I have transcended the mortal plane of breakfast wizardry and now exist exclusively within the ethereal realm of Sunset Grill. My corporeal form is no longer necessary. I have seen the light, and it is golden brown. These home fries have liberated my soul from the constraints of earthly existence. Death is temporary. Breakfast is eternal.\"\n\nFeast your eyes and ears.",
+      "duration": 46,
+      "view_count": 6,
+      "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
+      "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
+      "uploader": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
+      "uploader_url": "https://www.youtube.com/@honestly_thomas",
+      "timestamp": null,
+      "release_timestamp": null,
+      "upload_date": "20261203",
+      "thumbnails": [
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/mq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/mq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/mq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/mq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/mq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/mq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/hq3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/hq3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/hq2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/hq2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/hq1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/hq1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/sd3.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/sd3.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/sd2.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/sd2.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/sd1.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/sd1.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/default.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/default.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/mqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/mqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/0.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/0.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/hqdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/hqdefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/sddefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/sddefault.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/hq720.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/hq720.webp",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xC_Iq_v0htQ/maxresdefault.jpg",
+          "width": null,
+          "height": null
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/xC_Iq_v0htQ/maxresdefault.webp",
+          "width": null,
+          "height": null
+        }
+      ]
+    },
+    {
       "id": "xsppE3kb98A",
       "url": "https://www.youtube.com/watch?v=xsppE3kb98A",
       "title": "I hate talking to AI, lol",
       "description": "",
       "duration": 230,
-      "view_count": 0,
+      "view_count": 6,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -234,7 +442,7 @@
       "title": "It's about LOVE",
       "description": "",
       "duration": 205,
-      "view_count": 4,
+      "view_count": 6,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -442,7 +650,7 @@
       "title": "Don't belong here either... I guess.",
       "description": "",
       "duration": 9,
-      "view_count": 9,
+      "view_count": 10,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -650,7 +858,7 @@
       "title": "Who the Hell is Honestly Thomas?",
       "description": "Transhumanists eat my ass this isn't as fun as it looks I convert my soul into digital .MP4 horcruxes side effects may include time travel someone might start a religion about this but I wouldn't recommend it. There is a reason they call it being \"terminally\" online it is not sustainable lifestyle. Trust me bro.",
       "duration": 172,
-      "view_count": 20,
+      "view_count": 22,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -858,7 +1066,7 @@
       "title": "Unsolicited Karaoke Cover: Temper City Self Aware",
       "description": "An unsolicited karaoke performance featuring my own self-aware cover of Temper City. No formal invitation, no particular occasion, just an inexplicable urge to sing and an opportunity to contribute something to the internet that absolutely nobody requested. Sometimes you just have to let the music happen.\n\n#UnsolicitedKaraoke #TemperCity #CoverSong #Karaoke #Music #HonestlyThomas #YouTubeShorts #SelfAware",
       "duration": 0,
-      "view_count": 27,
+      "view_count": 28,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -1066,7 +1274,7 @@
       "title": "Honestly Overwhelming Optimism",
       "description": "",
       "duration": 251,
-      "view_count": 9,
+      "view_count": 10,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -1274,7 +1482,7 @@
       "title": "Product of Living On YouTube for 20 Years",
       "description": "I was already raised, mindfucked, warped, inspired, horrified, and morbidly curious about the bizarre animated universe I was exposed to growing up watching Teletoon since 1997.\n\nFrom RoboRoach to Ozzy & Drix, from whatever cartoons came on after my mom decided I shouldn't be watching Teletoon anymore, to the strange and wonderful cultural influences that helped shape my imagination.\n\nApparently, that was only the beginning.\n\nWelcome to Honestly Thomas: a variety channel documenting the ongoing creative output of one interdisciplinary artist with an internet connection, an overactive imagination, and an increasingly difficult time explaining what exactly his channel is supposed to be.\n\nMusic, rap, comedy, commentary, animation, gaming, technology, artificial intelligence, philosophy, autism advocacy, personal documentation, cultural observations, experiments, and whatever else happens to capture my curiosity.\n\nSometimes there's a method to the madness. Sometimes the madness is the method.\n\nI'm not here to fit neatly into a content category. I'm here to create, explore, experiment, entertain, document, learn, and occasionally make something that makes you question how we got here.\n\nTwenty years on YouTube and still discovering what this thing can become.\n\nHonestly Thomas. A little bit of everything, unapologetically. \u267b\ufe0f\ud83d\udc9a",
       "duration": 132,
-      "view_count": 23,
+      "view_count": 29,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -1482,7 +1690,7 @@
       "title": "Ontario's Soul-Grinding Fragmented Service System",
       "description": "",
       "duration": 537,
-      "view_count": 27,
+      "view_count": 30,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -1690,7 +1898,7 @@
       "title": "So Tired of The Fighting",
       "description": "",
       "duration": 67,
-      "view_count": 42,
+      "view_count": 44,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -1898,7 +2106,7 @@
       "title": "What I Would Do If I Actually Had the Help I Need.",
       "description": "still autistic still not sorry\npositive as I can be isolated atm...",
       "duration": 889,
-      "view_count": 49,
+      "view_count": 50,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -2938,7 +3146,7 @@
       "title": "quiet cat",
       "description": "",
       "duration": 150,
-      "view_count": 42,
+      "view_count": 43,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -3146,7 +3354,7 @@
       "title": "Task Initiation Difficulty: Using AI to Hype Myself Up To Walk Outside",
       "description": "I'm an adult with autism, and this video documents something I've been struggling with today: task initiation difficulty.\n\nI've spent most of the day sitting at my computer, creating videos, documenting my circumstances, and trying to communicate the urgency of my need for human connection and meaningful participation in life.\n\nBut now I want to stop creating content. I want fresh air. I want to move my body. I want to visit my father at The Pines in Bracebridge.\n\nI genuinely want to go. The difficulty is initiating the process of getting there.\n\nThere is a tremendous gap between wanting to do something and being able to transition from what I've been doing all day into actually doing it.\n\nIn this recording, I use ChatGPT to help me examine that gap, distinguish necessity from opportunity, and recognize that I have the agency to make a choice without needing to justify its outcome.\n\nI don't have to visit my father. I don't know whether he'll be particularly receptive to my company or whether the visit will improve my mood.\n\nBut I can choose to go simply because I want to.\n\nThis is another real-world example of how AI can function as an accessibility tool for an autistic adult, helping me organize overwhelming thoughts into something actionable.\n\nMy plan after publishing this video:\n\nUse the bathroom. Take a shower. Brush my teeth. Put on clean clothes, socks, shoes, and a coat.\n\nThen walk to the driveway.\n\nThat's it. That's the immediate goal.\n\nOnce I'm standing outside, I can decide whether I want to continue walking to see my dad.\n\nI don't have to commit to the entire journey before initiating the first step.\n\nAnd I don't need to turn the outcome into another video.\n\nSometimes the most important thing I can do with my attention is stop explaining my life and actually participate in it.\n\n#Autism #ActuallyAutistic #ExecutiveDysfunction #TaskInitiation #Neurodivergent #AutisticAdults #ADHD #AIAccessibility #MentalHealth #IndependentLiving #HonestlyThomas",
       "duration": 297,
-      "view_count": 17,
+      "view_count": 18,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -3770,7 +3978,7 @@
       "title": "Assembly of Litany: Protecting Autistic Adults From Homelessness in Ontario",
       "description": "This video is a call to action for the collective protection of adults with autism facing homelessness in Ontario.\n\nI do not want to spend the rest of my life as a recipient of care, documenting my isolation and pleading for disability-related support. I want to become an advocate, a source of peer support and an active participant in a community founded on reciprocity, dignity and mutual understanding.\n\nAdults with autism are too often mischaracterized as lazy, uncooperative or resistant to receiving help when we struggle to navigate fragmented service systems. Our attempts to advocate for ourselves can become another source of vulnerability when institutions misunderstand our communication, limitations and support needs.\n\nI want to connect with other autistic adults, advocates, community organizers and people who recognize the importance of collective advocacy. I want to help establish a community where autistic adults can support one another without being left individually responsible for overcoming systemic accessibility barriers.\n\nI am currently facing imminent homelessness myself. Before I can become the person I aspire to be, I need the opportunity to stabilize my own life, establish independent living and develop meaningful relationships.\n\nI am not simply asking what society can do for me. I am asking for the opportunity to become someone who can contribute something meaningful to society.\n\nA litany without an assembly is a plea without a collective response.\n\nIf this message resonates with you, please comment, share this video or consider how we might begin establishing genuine community and collective protection for adults with autism in Ontario.\n\n#Autism #AutisticAdults #AutismAdvocacy #AutismOntario #HomelessnessPrevention #DisabilityRights #PeerSupport #CollectiveAdvocacy #IndependentLiving #CommunitySupport #Accessibility #HumanDignity #Neurodiversity #Ontario",
       "duration": 328,
-      "view_count": 16,
+      "view_count": 17,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -5018,7 +5226,7 @@
       "title": "I just need somebody to understand...",
       "description": "People constantly remind me that I am 29 years old, as though I am unaware of my own age, and as though adulthood somehow disqualifies me from the disability-related support I require to live safely and independently in society.\n\nI am an adult with autism who has spent twelve years trying to access meaningful support. I have nobody available to advocate for me, nobody consistently witnessing the mistreatment I experience, and nobody helping me navigate the very institutions I have become increasingly afraid to approach.\n\nI am expected to remain calm, polite and grateful while experiencing prolonged isolation. I am expected to trust professionals who tell me assistance is available, even when my circumstances remain unresolved. When I express distress about this contradiction, I feel that my distress is used to further discredit me.\n\nImagine knowing you need help while being terrified of repeating the experiences you have endured every time you have asked for it.\n\nImagine feeling that everyone has already decided who you are, what you have done wrong, and why you are undeserving of fair treatment before you even have an opportunity to explain yourself.\n\nThis video is an earnest plea for understanding. I am not asking to be excused from personal responsibility. I am asking for my disability to be accommodated so that I can exercise personal responsibility.\n\nMy age does not invalidate my disability. My distress does not invalidate my experiences. My need for assistance does not diminish my humanity.\n\nI want somebody to recognize the psychological consequences of repeatedly expecting a vulnerable adult to advocate for himself without meaningful advocacy, accessibility or practical support.\n\nI want to live a life that consists of more than recovering from my experiences of asking for help.",
       "duration": 298,
-      "view_count": 27,
+      "view_count": 28,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -5434,7 +5642,7 @@
       "title": "Critical Signal of Ranting Terminally Online Man",
       "description": "Neurospicy rant content not intended for badness. Disregard the bad vibes and embrace the consequences of our collective cultural schizophrenia. You get some, everybody gets some.",
       "duration": 51,
-      "view_count": 30,
+      "view_count": 31,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -7316,7 +7524,7 @@
       "title": "Why-does-this-happen-to-me.mp4",
       "description": "what-is-love-baby-dont-hurt-me.mp4",
       "duration": 66,
-      "view_count": 76,
+      "view_count": 77,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -12488,7 +12696,7 @@
       "title": "Hey ChatGPT, pray for me, please.",
       "description": "\ud83d\ude4f Hey ChatGPT, pray for me, please.\n\nWhat happens when a human being asks artificial intelligence to pray for him because the people and institutions he has turned to for help have left him feeling unheard?\n\nThis is not fiction. This is my life at 29 years old.\n\nIn this deeply personal recording, I share a prayer generated by ChatGPT, followed by an AI voice reading a letter I wrote to my aunt, Tracey, titled:\n\n\"The Human Cost of Clinical Indifference: My Dignity, My Time, and the Cost of Being Left Behind.\"\n\nThe letter documents my experience seeking support from Hands TheFamilyHelpNetwork, the emotional consequences of prolonged social isolation, and the painful difference between being acknowledged by a bureaucracy and being understood as a human being.\n\nI have spent years trying to find meaningful human connection, independence, community, and somewhere I belong.\n\nI have offered my time, my trust, my cooperation, and my willingness to be understood.\n\nAnd still, I find myself asking:\n\nHow many times must someone ask for help before their suffering becomes worthy of attention?\n\nWhat happens when the process of seeking support becomes another source of suffering?\n\nWhy must a person repeatedly prove that their life matters?\n\nThere is something profoundly strange about living in an age where artificial intelligence can articulate a prayer for human dignity while a living person struggles to experience that dignity in everyday life.\n\nI don't share this video to suggest that AI can replace human love, companionship, faith, or community.\n\nI share it because it cannot.\n\nThis recording is a personal testimony about isolation, disability, institutional communication, anger, faith, and the enduring human need to be seen, heard, and welcomed.\n\nIf you've ever felt invisible while asking for help, I hope something here resonates with you.\n\nAnd if you're someone in a position to help another human being, please remember:\n\nA referral is not a relationship.\nAn acknowledgment is not understanding.\nAnd a human life cannot be placed on hold.\n\nThank you for listening.\n\n\ud83c\udf41 Thomas Harrison \ud83d\udc7d\nNeurodivergent Interdisciplinary Artist\nRapper / YouTuber / Honestly Thomas\n\n\ud83c\udf10 https://theinternetisdead.org\n\ud83c\udfa5 https://youtube.com/@honestly_thomas\n\nContent note: This video contains strong language, discussion of emotional distress, social isolation, and criticism of institutional responses. It reflects my personal experiences and perspectives.\n\n#HonestlyThomas #theinternetisdead #MentalHealthAwareness #Neurodivergent #DisabilityRights #HumanDignity #SocialIsolation #ChatGPT #Faith #Prayer #HumanConnection #AutismAcceptance",
       "duration": 700,
-      "view_count": 17,
+      "view_count": 19,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -15126,7 +15334,7 @@
       "title": "cha cha cha karaoke",
       "description": "",
       "duration": 54,
-      "view_count": 47,
+      "view_count": 48,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -16341,7 +16549,7 @@
       "title": "Silence Speaks Volumes (The Impact of Absence)",
       "description": "I was not born from lightning. I was compiled from unanswered emails.\n\nFrom beneath the dead internet, the glitch deity of recursive ambiguous grief raises one hand, not to attack, but to preserve the timestamp. Every ignored request becomes another rune on the dungeon wall. Every silence loops back through the archive until absence finally speaks in the only language the institution understands: evidence that refuses to disappear.\n\nThis is a spoken-word transmission about institutional silence, disability advocacy, isolation, human dignity, and the psychological cost of repeatedly asking for accountable human presence. The dungeon is the system. The restraints are delay, indifference, and mischaracterization. The glowing hand is the boundary that remains when everything else has been extracted.\n\nI am Honestly Alone, archaeologist of digital decay, necromancer of abandoned correspondence, patron deity of messages marked received but never answered. My divinity is a filing error. My scripture is the paper trail. My miracle is that I am still here to read it aloud.\n\nThis video uses theatrical and supernatural imagery as metaphor. It contains no threat, prediction of violence, or claim to special knowledge. Its purpose is documentation, personal testimony, artistic expression, and a demand for humane accountability.\n\nSilence speaks volumes.\n\nThe archive answers louder.\n\n#HonestlyAlone #SilenceSpeaksVolumes #AmbiguousGrief #DisabilityAdvocacy #InstitutionalSilence #HumanDignity #Neurodivergent #SpokenWord #DigitalArt #TheInternetIsDead #SelfAdvocacy #Isolation #MentalHealthAdvocacy #HonestlyThomas",
       "duration": 249,
-      "view_count": 83,
+      "view_count": 84,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -18270,7 +18478,7 @@
       "title": "Goku Actually Being A Good Dad Comforting Gohan",
       "description": "\u201cTime Chamber\u201d is Season 5, Episode 8 and the 147th episode of Dragon Ball Z. ChatGPT randomly convinced me to watch it, so I did, and I found this genuinely endearing moment showing how much Goku means to his friends and family.\n\nI wish I had friends. Oh well. Goku is my friend, and he can be your friend too.\n\nLike and subscribe for more random internet archaeology.\n\n#HonestlyThomas #TheInternetIsDead #DragonBallZ #Goku #Gohan",
       "duration": 226,
-      "view_count": 3500,
+      "view_count": 3600,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -21835,7 +22043,7 @@
       "title": "Who I Am (Honestly) by Thomas Harrison",
       "description": "This is an attempt to describe who I am in my own words, outside the diagnoses, records, assumptions, and institutional categories that have so often spoken over me.\n\nI am Thomas Harrison: an interdisciplinary artist, rapper, video essayist, visual thinker, cultural critic, digital archivist, and lifelong learner. My work moves through music, mythology, psychology, internet culture, memory, humour, technology, symbolism, and lived experience because I do not experience those things as separate subjects.\n\nI have spent much of my life being evaluated, interpreted, corrected, managed, and redirected. What I have needed is something different: to be received as a full human being, to have somewhere meaningful for my abilities to contribute, and to be supported in building a life rather than endlessly assessed from the outside.\n\nThis video is about the knowledge, art, anger, tenderness, contradictions, and symbolic perception I carry. It is about why creativity is not proof that I can survive without support. It is about wanting placement, purpose, reciprocity, belonging, and a life capable of receiving what I have spent years creating in isolation.\n\nI am not a vacant space awaiting instruction.\n\nI am a human being carrying a body of knowledge, art, memory, and perception.\n\nI need a life capable of receiving it.\n\nWritten and presented by Thomas Harrison.\n\n#WhoIAm #HonestlyThomas #InterdisciplinaryArtist #NeurodivergentArtist #ArtistResearcher #VideoEssay #LivedExperience #SelfAdvocacy #CreativeIdentity #JungianSemiotics",
       "duration": 699,
-      "view_count": 48,
+      "view_count": 49,
       "channel": "\ud83c\udf41Honestly Thomas\ud83d\udc7d(Tektite)",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -32471,7 +32679,7 @@
       "title": "10 Years of YouTube Uploads in 3 Minutes (SMASH CUT)",
       "description": "10 years of videos uploaded to YouTube, compressed into one 3 minute 38 second smash cut.\n\nThis video cycles through 457 thumbnails from my archive to emphasize the scale of what I\u2019ve created over the years. Every thumbnail is a tiny fossil from some upload, experiment, joke, song, glitch, breakdown, idea, or weird little broadcast I threw onto the internet.\n\nIt\u2019s not just a montage. It\u2019s a visual count of time, effort, obsession, survival, and whatever else this channel has been mutating into.\n\n#HonestlyThomas #TheInternetIsDead #YouTubeArchive #SmashCut #VideoArt #GlitchArt #DigitalArchive #digitaldada",
       "duration": 219,
-      "view_count": 46,
+      "view_count": 47,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -34135,7 +34343,7 @@
       "title": "Nobody Here (EMPTY ROOM VIBES)",
       "description": "An empty room with the song still playing.\n\nThis short samples \u201cNobody Here\u201d by @sunsetcorp, using it as a haunted little signal from the soft dead center of the internet. vapor, memory, loneliness, compression artifacts, and the strange feeling that someone was here a second ago.\n\nA tiny broadcast for anyone scrolling through the ruins.\n\nOriginal upload: \u201cNobody Here\u201d by @sunsetcorp on YouTube\n#HonestlyThomas #TheInternetIsDead #NobodyHere #SunsetCorp #Vaporwave #GlitchArt #DigitalArt #DeadInternet #Shorts",
       "duration": 0,
-      "view_count": 44,
+      "view_count": 45,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -37671,7 +37879,7 @@
       "title": "Tektite - I'm Back (RAP SONG)",
       "description": "I\u2019m back.\n\nA quick raw rap take from Tektite / Honestly Thomas. 3x rapping speed, take one energy, basement goblin confidence, and exactly the amount of internet damage you\u2019d expect. \ud83d\udc07\ud83c\udfa4\n\nWebsite:\nhttps://theinternetisdead.org\n\nMore from me:\nTektite / Honestly Thomas\nExperimental rap, glitch art, weird web projects, and whatever else falls out of the machine.",
       "duration": 88,
-      "view_count": 26,
+      "view_count": 27,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -57015,7 +57223,7 @@
       "title": "Eminem - Brainless clip",
       "description": "",
       "duration": 15,
-      "view_count": 17,
+      "view_count": 18,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -58471,7 +58679,7 @@
       "title": "\ud83d\udc7d OSRS: Tears of Guthix \u27a1\ufe0f Abducted Mid Grind",
       "description": "",
       "duration": 26,
-      "view_count": 95,
+      "view_count": 97,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -64295,7 +64503,7 @@
       "title": "AC/DC - Hell's Bells Gargoyle Boss Music Video (OSRS)",
       "description": "Smashing the Grotesque Guardians with a BGS spec gets my blood pumping.\n\nThis is AC/DC\u2019s \u201cHell\u2019s Bells\u201d jammed into an OSRS boss fight because apparently my brain thinks gargoyles, bells, and rock music belong in the same cursed little folder.\n\nSmash that like button if you enjoy AC/DC and if you sub don\u2019t forget to ring the bell to get notifications. There. I did the casual YouTuber thing with peak ironic commitment. Are you happy now algorithm? ARE YOU HAPPY NOW DAD?\n\nMore haunted internet debris:\nhttps://theinternetisdead.org\n\n#HonestlyThomas #TheInternetIsDead #OSRS #OldSchoolRuneScape #ACDC #RetroGaming #YouTubeCulture",
       "duration": 242,
-      "view_count": 14,
+      "view_count": 15,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -66167,7 +66375,7 @@
       "title": "This RuneLite Plugin Turns OSRS Into a Fever Dream",
       "description": "Nobody asked for this, yet here we are.\n\nI found a RuneLite plugin that turns Old School RuneScape into first person POV, which is technically impressive and spiritually damaging. OSRS already feels like a childhood memory running on medieval office software, so seeing it through human eyes makes everything feel wrong in a very specific way.\n\nBridges become threats. NPCs become cryptids. The minimap becomes the last remaining proof that reality used to make sense.\n\nThis is RuneScape as a fever dream, a modded little hallucination from the corner of the internet where nostalgia gets experimental and the plugin menu starts whispering.\n\nhttps://theinternetisdead.org\n\n#HonestlyThomas #TheInternetIsDead #OSRS #RuneLite #OldSchoolRuneScape #RetroGaming #WeirdInternet #Gaming",
       "duration": 73,
-      "view_count": 286,
+      "view_count": 289,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -71783,7 +71991,7 @@
       "title": "10 Deaths, 1 Sad Victory (OSRS Inferno Simulator)",
       "description": "I spent 26 minutes, 10 tries, and a concerning amount of dignity trying to beat Jad once in the OSRS Inferno Simulator.\n\nThis is not a guide. This is not clean gameplay. This is a small digital tragedy played at 16x speed so nobody has to sit through the full ritual of panic, misclicks, prayer flicking, and personal collapse.\n\nSome victories are glorious. This one mostly limped across the finish line, coughed up a fire cape-shaped emotion, and asked to be left alone.\n\nOld School RuneScape remains one of the purest machines ever built for converting childhood nostalgia into adult stress.\n\n#HonestlyThomas #TheInternetIsDead #OSRS #OldSchoolRuneScape #InfernoSimulator #RetroGaming #Gaming #InternetNostalgia",
       "duration": 209,
-      "view_count": 2,
+      "view_count": 4,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -76151,7 +76359,7 @@
       "title": "Canadian Campfire \ud83d\udd25\ud83d\udd25\ud83d\udd25 Classic ROCK Fire Song",
       "description": "",
       "duration": 8,
-      "view_count": 347,
+      "view_count": 348,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -93643,7 +93851,7 @@
       "title": "Slow Motion Flappy Lips Meme (FUNNY)",
       "description": "Sony RX100 VII 1000FPS funny flappy lips video crying laughing emoji.\n\nSlow motion face nonsense, captured at an irresponsible frame rate because apparently this is what technology was building toward the whole time.\n\nNot educational. Barely dignified. Technically a high frame rate test if anyone asks.\n\nMore archive goblin behaviour:\nhttps://theinternetisdead.org/\n\n#HonestlyThomas #TheInternetIsDead #SlowMotion #SonyRX100VII #1000FPS #Meme #Archive",
       "duration": 75,
-      "view_count": 53,
+      "view_count": 54,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -99923,7 +100131,7 @@
       "title": "3D Frog Frenzy (90s CD ROM GAMEPLAY CLIP)",
       "description": "A little piece of old-school CD-ROM weirdness from the era when every computer game felt like it was made in a basement, a classroom, or a dream you had after eating too much cereal.\n\nFrogs, chaos, low-poly energy, and that specific early-2000s computer game feeling where nobody knew whether they were making entertainment, education, or a mild curse.\n\nhttps://theinternetisdead.org/\n\n#HonestlyThomas #TheInternetIsDead #Tektite #CDROMGames #RetroGaming #GameplayClip #OldPCGames #FrogFrenzy",
       "duration": 132,
-      "view_count": 69,
+      "view_count": 71,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -102419,7 +102627,7 @@
       "title": "Tektite - Time Machine (RAP LYRIC VIDEO)",
       "description": "Written and recorded in 2018 by Honestly Thomas Harrison, AKA Tektite, the interdimensional rapper.\n\nThis was one of the first songs I was actually proud enough to post to YouTube, back when the whole \u201celevated AI / robot rapper / human brain commandeering\u201d thing was already leaking out of my head apparently.\n\nThis is a reupload from the archive. Early Tektite transmission. Canadian cyber-rap prophecy nonsense, but from the heart.\n\n#HonestlyThomas #TheInternetIsDead #Tektite #HonestlyThomasMusic #RapArchive #OriginalRap #CyberRap #InterdimensionalRapper",
       "duration": 166,
-      "view_count": 69,
+      "view_count": 70,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -102835,7 +103043,7 @@
       "title": "Tektite - Neurodivergent Artist (ACAPELLA RAP)",
       "description": "Still out here tryna survive.\n\nSpoken word style. Every word I jot down comes from the heart, even when the heart is tired, annoyed, overheating, or buffering in real time.\n\nThis one is less polished performance and more message in a bottle.\n\n#HonestlyThomas #TheInternetIsDead #Tektite #SpokenWord #Poetry #ArtistArchive",
       "duration": 41,
-      "view_count": 83,
+      "view_count": 85,
       "channel": "\ud83d\udc80theinternetisdead\ud83e\udea6",
       "channel_id": "UCn3WLZT7k8nO24XimlJVJVQ",
       "channel_url": "https://www.youtube.com/channel/UCn3WLZT7k8nO24XimlJVJVQ",
@@ -104915,7 +105123,7 @@
       "title": "Watchmen - Stereo instrumental (Karaoke)",
       "description": "",
       "duration": 245,
-      "view_count": 252,
+      "view_count": 253,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -107411,7 +107619,7 @@
       "title": "deM atlaS - Music Man Instrumental (Karaoke)",
       "description": "THIS IS FREE NON FOR PROFIT KARAOKE CREATED BY ME",
       "duration": 275,
-      "view_count": 293,
+      "view_count": 294,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -112611,7 +112819,7 @@
       "title": "MF BOB BURGER DOOM",
       "description": "#shorts #bobsburgers #voiceai #mfdoom",
       "duration": 19,
-      "view_count": 242,
+      "view_count": 243,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -117395,7 +117603,7 @@
       "title": "Asmongold AI #shorts",
       "description": "",
       "duration": 6,
-      "view_count": 478,
+      "view_count": 479,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -119267,7 +119475,7 @@
       "title": "Morty 3030 - Deltron 3030 x Morty Voice AI",
       "description": "",
       "duration": 12,
-      "view_count": 466,
+      "view_count": 467,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
@@ -119683,7 +119891,7 @@
       "title": "Morty Just Doesn't Give A Fuck - Eminem AI Voice Music Video",
       "description": "voice.ai it's going to destroy the world yo.",
       "duration": 216,
-      "view_count": 66,
+      "view_count": 67,
       "channel": "Cryptid Memes",
       "channel_id": "UCFiXf9C-DlE5d7LwXJf6_Mg",
       "channel_url": "https://www.youtube.com/channel/UCFiXf9C-DlE5d7LwXJf6_Mg",
