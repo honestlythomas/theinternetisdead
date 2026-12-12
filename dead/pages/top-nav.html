@@ -422,6 +422,7 @@
         <span class="top-nav__page-menu-list" id="section-menu-list" role="menu" aria-label="Content section">
           <span class="top-nav__page-row" data-section="experiments"><button class="top-nav__favorite-star" type="button" aria-label="Favorite Experiments" title="Favorite Experiments">☆</button><button class="top-nav__page-choice" type="button" role="menuitem">Experiments</button></span>
           <span class="top-nav__page-row" data-section="games"><button class="top-nav__favorite-star" type="button" aria-label="Favorite Games" title="Favorite Games">☆</button><button class="top-nav__page-choice" type="button" role="menuitem">Games</button></span>
+          <span class="top-nav__page-row" data-section="videos"><button class="top-nav__favorite-star" type="button" aria-label="Favorite Videos" title="Favorite Videos">☆</button><button class="top-nav__page-choice" type="button" role="menuitem">Videos</button></span>
           <span class="top-nav__page-row" data-section="main"><button class="top-nav__favorite-star" type="button" aria-label="Favorite Main Page" title="Favorite Main Page">☆</button><button class="top-nav__page-choice" type="button" role="menuitem">Main Page</button></span>
           <span class="top-nav__page-row" data-section="dead-chat" data-path="/dead/chat/"><button class="top-nav__favorite-star" type="button" aria-label="Favorite Dead Chat" title="Favorite Dead Chat">☆</button><button class="top-nav__page-choice" type="button" role="menuitem">Dead Chat</button></span>
         </span>
@@ -545,6 +546,7 @@
     return {
       experiments: "Experiments",
       games: "Games",
+      videos: "Videos",
       main: "Main Page",
       "dead-chat": "Dead Chat"
     }[section] || "Main Page";
@@ -553,7 +555,7 @@
   function loadFavoriteSection() {
     try {
       const saved = localStorage.getItem(FAVORITE_SECTION_KEY) || "";
-      return ["main", "games", "experiments", "dead-chat"].includes(saved) ? saved : "";
+      return ["main", "games", "experiments", "videos", "dead-chat"].includes(saved) ? saved : "";
     } catch (error) {
       return "";
     }
@@ -594,7 +596,7 @@
   }
 
   function setCurrentSection(section, publish = false) {
-    if (!["main", "games", "experiments", "dead-chat"].includes(section)) return;
+    if (!["main", "games", "experiments", "videos", "dead-chat"].includes(section)) return;
     currentSection = section;
     sectionSelect.textContent = sectionLabel(section);
     setSectionMenuOpen(false);
@@ -656,7 +658,7 @@
     const stateSection = event.data.path === "/dead/chat/"
       ? "dead-chat"
       : event.data.section;
-    if (["main", "games", "experiments", "dead-chat"].includes(stateSection)) {
+    if (["main", "games", "experiments", "videos", "dead-chat"].includes(stateSection)) {
       setCurrentSection(stateSection, false);
     }
     if (typeof event.data.path === "string") {
