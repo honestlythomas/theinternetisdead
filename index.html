@@ -521,7 +521,8 @@ window.addEventListener("resize", scheduleSplashFit);
 const shellSections = {
   main: { path: "/", src: null, title: "Main Page" },
   games: { path: "/dead/games/", src: "/dead/games/content.html", title: "Games" },
-  experiments: { path: "/dead/experiments/", src: "/dead/experiments/content.html", title: "Experiments" }
+  experiments: { path: "/dead/experiments/", src: "/dead/experiments/content.html", title: "Experiments" },
+  videos: { path: "/dead/stuff/thumbnail-grid/index.html", src: "/dead/stuff/thumbnail-grid/index.html", title: "Videos" }
 };
 const shellRouteParams = new URLSearchParams(window.location.search);
 const embeddedShell = shellRouteParams.get("embedded-shell") === "1" && window.top !== window;
@@ -564,6 +565,9 @@ function routeFromPath(pathname) {
   }
   if (path === "/dead/experiments" || path === "/dead/experiments/") {
     return { ...shellSections.experiments, section: "experiments" };
+  }
+  if (path === "/dead/stuff/thumbnail-grid/index.html" || path === "/dead/stuff/thumbnail-grid/" || path === "/dead/stuff/thumbnail-grid") {
+    return { ...shellSections.videos, section: "videos" };
   }
   if (path === "/dead/chat/" || path === "/dead/chat") {
     return {
